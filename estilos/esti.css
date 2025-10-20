@@ -1,0 +1,32 @@
+*{margin: 0px; padding: 0px;}
+.p{
+    background-color: aqua;
+    padding:5px ;
+    margin:5px ;
+    height: 550px;
+}
+.tit{
+    background-color: bisque;
+    margin:5px ;
+    height: 15%;
+}
+.tit li{
+    display: inline;
+    text-decoration: none;
+}
+.cont{
+    background-color: bisque;
+    margin: 5px;
+    height: 70%;
+}
+.pie{
+    background-color: bisque;
+    margin: 5px;
+    height: 10%;
+}
+h3{
+    text-align: center;
+}
+img{
+    margin-inline: 30%;
+}
